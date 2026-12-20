@@ -1,0 +1,36 @@
+{
+  "name": "kin-and-sky",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.mjs",
+    "serve": "node server.mjs",
+    "assert-signs": "node scripts/assert-signs.js",
+    "test-moon": "node scripts/test-moon-regression.mjs",
+    "test-aspects": "node scripts/test-aspects.mjs",
+    "test-duplicates": "node scripts/test-prune-duplicates.mjs",
+    "test-known": "node scripts/verify-known-family.mjs",
+    "test-birth-charts": "node scripts/fetch-birth-charts.mjs",
+    "test-pwa": "node scripts/test-pwa.mjs",
+    "test-gestures": "node scripts/test-tree-gestures.mjs",
+    "test-sample": "node scripts/test-sample-storage.mjs",
+    "test-family-book": "node scripts/test-family-book.mjs",
+    "test-abyss": "node scripts/test-abyss-wheel.mjs",
+    "test-houses": "node scripts/test-houses.mjs",
+    "test": "npm run assert-signs && npm run test-moon && npm run test-aspects && npm run test-known && npm run test-duplicates && npm run test-birth-charts && npm run test-pwa && npm run test-gestures && npm run test-sample && npm run test-family-book && npm run test-abyss && npm run test-houses",
+    "verify": "npm test && npm run build && REQUIRE_DIST=1 npm run test-pwa"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  },
+  "dependencies": {
+    "appwrite": "^29.2.0",
+    "astronomy-engine": "^2.1.19",
+    "jspdf": "^4.2.1",
+    "xlsx": "^0.18.5"
+  }
+}
